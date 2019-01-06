@@ -1,4 +1,3 @@
-# ColumbiaFall2018_IoT: Smart Personal Trainer
 _My final project of the course_ **EECSE 4764 Internet of Things** _as a M.S. student at Columbia University._
 
 [![Project Demo](https://img.youtube.com/vi/TymSHutLJ2Y/0.jpg)](http://www.youtube.com/watch?v=TymSHutLJ2Y)
